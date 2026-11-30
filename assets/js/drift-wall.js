@@ -8,8 +8,8 @@
 
 (function () {
   var EVENTS = [
-    { slug: "lsvz-x-racing-zurich-futsal-tournament-vol-2", name: "LSVZ x Racing Zurich Futsal Tournament Vol. 2", date: "28 Nov 2026" },
-    { slug: "delirio-vol-3", name: "DELIRIO [VOL.3]", date: "9 Oct 2026" },
+    { slug: "lsvz-x-racing-zurich-futsal-tournament-vol-2", name: "LSVZ x Racing Zurich Futsal Tournament Vol. 2", date: "28 Nov 2026", coverVersion: 2 },
+    { slug: "delirio-vol-3", name: "DELIRIO [VOL.3]", date: "9 Oct 2026", coverVersion: 2 },
     { slug: "bqm-tardeo", name: "BQM Tardeo", date: "25 Sep 2026" },
     { slug: "lsvz-x-mapz-padel-tournament", name: "LSVZ x MAPZ Padel Tournament", date: "25 Apr 2026" },
     { slug: "ski-weekend-vol-3", name: "Ski-Weekend [Vol.3]", date: "27-29 Mar 2026" },
@@ -32,7 +32,7 @@
     { slug: "menage-a-quatre", name: "Ménage à Quatre", date: "11 May 2023" }
   ].map(function (e) {
     return {
-      image: "assets/img/optimized/events-past/" + e.slug + "/cover-480.webp" + (e.slug === "delirio-vol-3" ? "?v=2" : ""),
+      image: "assets/img/optimized/events-past/" + e.slug + "/cover-480.webp" + (e.coverVersion ? "?v=" + e.coverVersion : ""),
       title: e.name,
       date: e.date
     };
